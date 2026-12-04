@@ -82,7 +82,7 @@ dependencies {
     testImplementation("org.testcontainers:testcontainers-postgresql")
     testImplementation("org.testcontainers:testcontainers-localstack")
     testImplementation("io.mockk:mockk:1.14.11")
-    testImplementation("org.awaitility:awaitility:4.3.0")
+    testImplementation("org.awaitility:awaitility:4.4.0")
 }
 
 kotlin {
