@@ -44,7 +44,7 @@ jobs:
           }
 
       - name: Lint (examples)
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           working-directory: implementations/go/examples
           version: latest
@@ -60,7 +60,7 @@ jobs:
           go vet ./...
 
       - name: Lint (harness)
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           working-directory: implementations/go/harness
           version: latest
